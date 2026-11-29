@@ -81,7 +81,7 @@ extension UpcomingMedicinesView: UITableViewDataSource {
     
     func tableView(_ tableView: UITableView, cellForRowAt indexPath: IndexPath) -> UITableViewCell {
         let cell = UITableViewCell()
-        let contents = MedicineRowView2()
+        let contents = MedicineRowView()
         contents.configure(title: sections[indexPath.section].items[indexPath.row], subTitle: "genericName - strength")
         cell.contentView.addSubview(contents)
         cell.accessoryType = .disclosureIndicator

@@ -12,8 +12,6 @@ class LoadingSpinnerAlert {
             spinner.leadingAnchor.constraint(equalTo: alert.view.leadingAnchor, constant: 20)
         ])
         return alert
-        
-//        present(alert, animated: true)
     }
 }
 

@@ -1,6 +1,6 @@
 import UIKit
 
-class MedicineRowView2: UIView {
+class MedicineRowView: UIView {
     
     private let medicineIcon = UIImageView()
     private let medicineTextWraper = UIStackView()

@@ -5,7 +5,7 @@ class UpNextCardView: UIView {
     private let headerStack = UIStackView()
     private let cardLabel = UILabel()
     private let seeAllButton = LinkButton(title: "See All")
-    private let medicineInfo = MedicineRowView2()
+    private let medicineInfo = MedicineRowView()
     private let actionButtonsStack = UIStackView()
     
     init() {
